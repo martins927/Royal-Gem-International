@@ -195,6 +195,9 @@ footer { background: #05162a; color: rgba(255,255,255,.65); }
 }
 @media (max-width: 760px) {
   .container { width: min(100% - 32px, 1160px); }
+  .page-hero { min-height: 260px; }
+  .content-grid, .mission-grid, .academic-detail, .steps-grid { grid-template-columns: 1fr; }
+  .content-grid { gap: 36px; }
   .nav-inner { height: 74px; }
   .brand-mark { width: 46px; height: 46px; }
   .brand-text strong { font-size: 17px; }

@@ -15,11 +15,14 @@ navLinks.querySelectorAll("a").forEach((link) => {
   });
 });
 
-document.querySelector(".contact-form").addEventListener("submit", (event) => {
-  event.preventDefault();
-  const form = event.currentTarget;
-  const button = form.querySelector("button");
-  button.textContent = "Message Sent ✓";
-  button.disabled = true;
-  form.reset();
-});
+const contactForm = document.querySelector(".contact-form");
+if (contactForm) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const button = form.querySelector("button");
+    button.textContent = "Message Sent ✓";
+    button.disabled = true;
+    form.reset();
+  });
+}
