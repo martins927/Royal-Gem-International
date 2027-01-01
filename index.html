@@ -150,15 +150,15 @@
         <div class="news-grid">
           <article>
             <div class="news-image news-one"><span>News</span></div>
-            <div class="news-body"><time>12 August 2026</time><h3>Royal Gem pupils celebrate outstanding results</h3><a href="#news">Read story →</a></div>
+            <div class="news-body"><time>12 August 2026</time><h3>Royal Gem pupils celebrate outstanding results</h3><a href="#news" data-story="results">Read story →</a></div>
           </article>
           <article>
             <div class="news-image news-two"><span>Events</span></div>
-            <div class="news-body"><time>04 August 2026</time><h3>Our annual cultural day brings learning to life</h3><a href="#news">Read story →</a></div>
+            <div class="news-body"><time>04 August 2026</time><h3>Our annual cultural day brings learning to life</h3><a href="#news" data-story="culture">Read story →</a></div>
           </article>
           <article>
             <div class="news-image news-three"><span>Activities</span></div>
-            <div class="news-body"><time>28 July 2026</time><h3>New term: a fresh opportunity to excel</h3><a href="#news">Read story →</a></div>
+            <div class="news-body"><time>28 July 2026</time><h3>New term: a fresh opportunity to excel</h3><a href="#news" data-story="term">Read story →</a></div>
           </article>
         </div>
       </div>
@@ -179,6 +179,16 @@
       </div>
     </section>
   </main>
+
+  <div class="story-modal" id="storyModal" role="dialog" aria-modal="true" aria-labelledby="storyTitle" hidden>
+    <div class="story-backdrop" data-close-story></div>
+    <article class="story-dialog">
+      <button class="story-close" type="button" aria-label="Close story" data-close-story>×</button>
+      <time id="storyDate"></time>
+      <h2 id="storyTitle"></h2>
+      <div id="storyText"></div>
+    </article>
+  </div>
 
   <footer>
     <div class="container footer-grid">
